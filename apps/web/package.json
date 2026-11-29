@@ -73,7 +73,7 @@
     "wrangler": "4.156.0",
     "@keundal/core": "workspace:*",
     "@keundal/plugin-store-memory": "workspace:*",
-    "fake-indexeddb": "6.2.6",
+    "fake-indexeddb": "6.2.8",
     "@keundal/plugin-chat-desktop": "workspace:*",
     "@keundal/llm": "workspace:*",
     "@keundal/trace": "workspace:*"

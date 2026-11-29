@@ -43,7 +43,7 @@
     "@keundal/trace": "workspace:*",
     "@keundal/tsconfig": "workspace:*",
     "@types/node": "catalog:",
-    "fake-indexeddb": "6.2.6",
+    "fake-indexeddb": "6.2.8",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
